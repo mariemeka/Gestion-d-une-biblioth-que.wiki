@@ -1,4 +1,4 @@
 je vais ajouté le diagramme SWOT
 
 
-![Diagramme SWOT](<img src="diagrammeswot.PNG">)
+![Diagramme SWOT](image/diagrammeswot.png)
