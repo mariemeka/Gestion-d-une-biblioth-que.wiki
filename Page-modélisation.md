@@ -1,5 +1,4 @@
 je vais ajouté le diagramme SWOT
 
 
-![Diagramme SWOT](image/diagrammeswot.png)
-
+![DIAGRAMME-SWOT](file:///C:/Users/marieme%20ka/Desktop/SWOT.png)
