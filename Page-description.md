@@ -2,3 +2,4 @@ Le but du projet est d'aider les élèves à retrouver les livres c'est a dire  
 Autrement dit la gestion Automatique au lieu de la gestion Manuel.
 D'où L' Application qui permet de controler une bibliothèque.
 voici un repére de mon idée:
+![Repère](IMG_20190103_205801_0.jpg)
